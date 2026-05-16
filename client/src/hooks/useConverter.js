@@ -54,7 +54,7 @@ export const useConverter = () => {
     formData.append('quality', file.quality);
 
     try {
-      const response = await axios.post('http://localhost:5000/api/convert', formData, {
+      const response = await axios.post('/api/convert', formData, {
         responseType: 'blob', // Important: receive as Blob
         headers: { 'Content-Type': 'multipart/form-data' }
       });
